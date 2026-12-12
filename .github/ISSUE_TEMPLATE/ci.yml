@@ -1,0 +1,22 @@
+---
+name: Solicitud de cambio o error
+about: Registrar un error, una mejora o una tarea del proyecto
+labels: ''
+---
+
+**Tipo:** (error / mejora / tarea técnica / documentación)
+
+**Descripción:**
+<!-- Qué pasa o qué se necesita -->
+
+**Pasos para reproducir (si es un error):**
+1.
+2.
+
+**Resultado esperado:**
+
+**Evidencia:** (captura, mensaje de error o enlace)
+
+**Prioridad:** (crítica / alta / media / baja)
+
+**Criterio de aceptación:** (cómo se sabe que quedó resuelto)
