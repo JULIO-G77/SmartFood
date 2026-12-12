@@ -47,6 +47,14 @@
     "coverageReporters": [
       "text",
       "text-summary"
-    ]
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 78,
+        "branches": 78,
+        "functions": 80,
+        "lines": 77
+      }
+    }
   }
 }
