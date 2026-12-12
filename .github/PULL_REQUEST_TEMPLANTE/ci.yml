@@ -1,0 +1,16 @@
+## Qué cambia
+<!-- Resumen corto del cambio y la solicitud (Issue) que atiende: Closes #N -->
+
+## Tipo de cambio
+- [ ] Corrección (correctivo)
+- [ ] Prevención o mejora técnica (preventivo)
+- [ ] Adaptación al entorno (adaptativo)
+- [ ] Función nueva o mejora (perfectivo)
+
+## Lista de verificación (definición de hecho)
+- [ ] Las pruebas automáticas pasan (`npm test` en `backend`)
+- [ ] Agregué o actualicé pruebas para este cambio (caso exitoso, de error y de permisos)
+- [ ] La cobertura no bajó
+- [ ] No incluí contraseñas, tokens ni datos reales (usar variables de entorno)
+- [ ] Actualicé `cambios.md` y la documentación si hace falta
+- [ ] Probé el cambio en local antes de pedir la revisión
